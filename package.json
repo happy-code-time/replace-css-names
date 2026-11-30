@@ -1,27 +1,34 @@
 {
-  "name": "replace-css-names",
-  "version": "1.0.3",
-  "description": "",
-  "main": "index.js",
+  "name": "@hctlabs/replace-css-names",
+  "version": "2.0.0",
+  "description": "High-performance O(N) CSS, SCSS, Twig, HTML, React (TSX/JSX/JS) class and ID obfuscator supporting both Atomic (1:1) and Bundle (.x12X { ... }) modes.",
+  "type": "module",
+  "main": "./lib/index.mjs",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": "./lib/index.mjs"
+  },
   "scripts": {
-    "build": "./node_modules/typescript/bin/tsc",
-    "watch": "./node_modules/typescript/bin/tsc --watch"
+    "test": "node --test tests/replace-css-names.test.mjs"
   },
   "keywords": [
-    "replace css",
-    "replace css names"
+    "replace-css-names",
+    "css-obfuscator",
+    "twig-obfuscator",
+    "react-obfuscator",
+    "tailwind-obfuscator"
   ],
-  "author": "David Janitzek <david.janitzek@gmail.com>",
+  "author": "hctlabs",
   "license": "MIT",
-  "dependencies": {
-    "chalk": "^4.1.2",
-    "fs": "0.0.1-security",
-    "path": "^0.12.7",
-    "readline": "^1.3.0",
-    "through2": "^4.0.2"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/happy-code-time/replace-css-names.git"
   },
-  "devDependencies": {
-    "@types/node": "^16.10.3",
-    "typescript": "^4.4.3"
-  }
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "lib",
+    "README.md"
+  ]
 }
